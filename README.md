@@ -91,3 +91,12 @@ The built-in benchmark compares the engine with a simple vector-queue implementa
 | Narrow synthetic benchmark | Insert/cancel timings do not predict performance under real traffic or matching-heavy load. | Replay representative traffic and measure end-to-end tail latency, throughput, contention, and recovery under load. |
 
 These are deliberate scope boundaries for a simulator, not claims that it is ready to handle real money. See [`ENGINEERING_LOG.md`](ENGINEERING_LOG.md) for implementation details, test notes, and remaining caveats.
+
+👨‍💻 Author
+Vansh Panchal
+
+High-school student exploring programming, technology, economics, and interdisciplinary problem-solving.
+
+Always learning. Always experimenting.
+
+Built as an independent learning project.
