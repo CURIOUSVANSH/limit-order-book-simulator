@@ -1,5 +1,9 @@
 # Limit Order Book Simulator
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/Open_Source-181717?style=for-the-badge&logo=github&logoColor=white)
+![C++](https://shields.io)
+
 A small, deterministic limit order book simulator. The matching engine is written in C++; a Python tool runs it, summarizes its report, and creates SVG charts.
 
 > **Scope:** This is an educational and portfolio project. It is not connected to an exchange and must not be used to place live orders.
